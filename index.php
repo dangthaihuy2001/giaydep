@@ -30,5 +30,5 @@
     require_once LIBRARIES."router.php";
  
     /* Template */
-    include TEMPLATE."index.php";
+    include TEMPLATE."index.php"; 
 ?>
